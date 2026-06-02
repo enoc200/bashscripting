@@ -1,0 +1,4 @@
+john,john@example.com
+mary,mary@example.com
+alice,alice@example.com
+peter,peter@example.com
